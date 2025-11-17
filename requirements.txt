@@ -1,0 +1,14 @@
+Flask
+Flask-JWT-Extended
+firebase-admin
+mediatr
+python-dotenv
+flask-problem-details
+google-cloud-firestore
+packaging
+Simpful
+Werkzeug
+numpy
+setuptools
+wheel
+flask-cors
